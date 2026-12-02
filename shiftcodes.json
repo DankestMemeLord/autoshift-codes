@@ -6,11 +6,22 @@
       "attribution": "Data provided by https://mentalmars.com",
       "permalink": "https://raw.githubusercontent.com/DankestMemeLord/autoshift-codes/refs/heads/main/shiftcodes.json",
       "generated": {
-        "human": "2026-11-26 00:04:25.778110+00:00"
+        "human": "2026-12-02 22:11:47.640658+00:00"
       },
       "newcodecount": 6
     },
     "codes": [
+      {
+        "code": "HX6TB-JC9HT-JTJB3-3JTTB-JWCXX",
+        "type": "shift",
+        "game": "Borderlands: Game of the Year Edition",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-02 22:11:41.497208+00:00",
+        "expires": "Dec 8, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-golden-keys/"
+      },
       {
         "code": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
         "type": "shift",
@@ -18,8 +29,8 @@
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-11-26 00:04:19.736116+00:00",
-        "expires": "Dec 1, 2026",
-        "expired": false,
+        "expires": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-golden-keys/"
       },
       {
@@ -29,8 +40,8 @@
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-11-13 22:04:08.756650+00:00",
-        "expires": "Nov 17, 2026",
-        "expired": false,
+        "expires": "S6RJJ-6THZT-BJJTJ-TB3JT-R995J",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-golden-keys/"
       },
       {
@@ -40,8 +51,8 @@
         "platform": "universal",
         "reward": "20 Golden Keys",
         "archived": "2026-11-13 22:04:08.756650+00:00",
-        "expires": "Nov 16, 2026",
-        "expired": false,
+        "expires": "CZKJJ-35RH6-T9K9C-9TJJT-SXRCT",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-golden-keys/"
       },
       {
@@ -62,8 +73,8 @@
         "platform": "universal",
         "reward": "2 Golden Keys",
         "archived": "2026-11-13 22:04:08.756650+00:00",
-        "expires": "Unknown",
-        "expired": false,
+        "expires": "WZ53T-6SC9F-B95ZW-H3T33-W3JS6",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-golden-keys/"
       },
       {
@@ -859,14 +870,25 @@
         "link": "https://mentalmars.com/game-news/borderlands-golden-keys/"
       },
       {
+        "code": "HX6TB-JC9HT-JTJB3-3JTTB-JWCXX",
+        "type": "shift",
+        "game": "Borderlands 2",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-02 22:11:42.357722+00:00",
+        "expires": "Dec 8, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-2-golden-keys/"
+      },
+      {
         "code": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
         "type": "shift",
         "game": "Borderlands 2",
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-11-26 00:04:20.590680+00:00",
-        "expires": "Dec 1, 2026",
-        "expired": false,
+        "expires": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-2-golden-keys/"
       },
       {
@@ -876,8 +898,8 @@
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-11-13 22:04:09.602272+00:00",
-        "expires": "Nov 17, 2026",
-        "expired": false,
+        "expires": "S6RJJ-6THZT-BJJTJ-TB3JT-R995J",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-2-golden-keys/"
       },
       {
@@ -887,8 +909,8 @@
         "platform": "universal",
         "reward": "20 Golden Keys",
         "archived": "2026-11-13 22:04:09.602272+00:00",
-        "expires": "Nov 16, 2026",
-        "expired": false,
+        "expires": "CZKJJ-35RH6-T9K9C-9TJJT-SXRCT",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-2-golden-keys/"
       },
       {
@@ -909,8 +931,8 @@
         "platform": "universal",
         "reward": "2 Golden Keys",
         "archived": "2026-11-13 22:04:09.602272+00:00",
-        "expires": "Unknown",
-        "expired": false,
+        "expires": "WZ53T-6SC9F-B95ZW-H3T33-W3JS6",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-2-golden-keys/"
       },
       {
@@ -3411,14 +3433,25 @@
         "link": "https://mentalmars.com/game-news/get-borderlands-2-luck-zafords-shift-codes/"
       },
       {
+        "code": "HX6TB-JC9HT-JTJB3-3JTTB-JWCXX",
+        "type": "shift",
+        "game": "Borderlands 3",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-02 22:11:45.043731+00:00",
+        "expires": "Dec 8, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-3-golden-keys/"
+      },
+      {
         "code": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
         "type": "shift",
         "game": "Borderlands 3",
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-11-26 00:04:23.127675+00:00",
-        "expires": "Dec 1, 2026",
-        "expired": false,
+        "expires": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-3-golden-keys/"
       },
       {
@@ -3428,8 +3461,8 @@
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-11-13 22:04:12.154233+00:00",
-        "expires": "Nov 17, 2026",
-        "expired": false,
+        "expires": "S6RJJ-6THZT-BJJTJ-TB3JT-R995J",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-3-golden-keys/"
       },
       {
@@ -3439,8 +3472,8 @@
         "platform": "universal",
         "reward": "20 Golden Keys",
         "archived": "2026-11-13 22:04:12.154233+00:00",
-        "expires": "Nov 16, 2026",
-        "expired": false,
+        "expires": "CZKJJ-35RH6-T9K9C-9TJJT-SXRCT",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-3-golden-keys/"
       },
       {
@@ -3461,8 +3494,8 @@
         "platform": "universal",
         "reward": "2 Golden Keys",
         "archived": "2026-11-13 22:04:12.154233+00:00",
-        "expires": "Unknown",
-        "expired": false,
+        "expires": "WZ53T-6SC9F-B95ZW-H3T33-W3JS6",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-3-golden-keys/"
       },
       {
@@ -4313,14 +4346,25 @@
         "link": "https://mentalmars.com/game-news/borderlands-3-golden-keys/"
       },
       {
+        "code": "HX6TB-JC9HT-JTJB3-3JTTB-JWCXX",
+        "type": "shift",
+        "game": "Borderlands The Pre-Sequel",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-02 22:11:45.885240+00:00",
+        "expires": "Dec 8, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/bltps-golden-keys/"
+      },
+      {
         "code": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
         "type": "shift",
         "game": "Borderlands The Pre-Sequel",
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-11-26 00:04:24.013479+00:00",
-        "expires": "Dec 1, 2026",
-        "expired": false,
+        "expires": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/bltps-golden-keys/"
       },
       {
@@ -4330,8 +4374,8 @@
         "platform": "universal",
         "reward": "5 Golden Keys",
         "archived": "2026-11-13 22:04:13.048487+00:00",
-        "expires": "Nov 17, 2026",
-        "expired": false,
+        "expires": "S6RJJ-6THZT-BJJTJ-TB3JT-R995J",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/bltps-golden-keys/"
       },
       {
@@ -4341,8 +4385,8 @@
         "platform": "universal",
         "reward": "20 Golden Keys",
         "archived": "2026-11-13 22:04:13.048487+00:00",
-        "expires": "Nov 16, 2026",
-        "expired": false,
+        "expires": "CZKJJ-35RH6-T9K9C-9TJJT-SXRCT",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/bltps-golden-keys/"
       },
       {
@@ -4363,8 +4407,8 @@
         "platform": "universal",
         "reward": "2 Golden Keys",
         "archived": "2026-11-13 22:04:13.048487+00:00",
-        "expires": "Unknown",
-        "expired": false,
+        "expires": "WZ53T-6SC9F-B95ZW-H3T33-W3JS6",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/bltps-golden-keys/"
       },
       {
@@ -6392,14 +6436,25 @@
         "link": "https://mentalmars.com/game-news/bltps-golden-keys/"
       },
       {
+        "code": "HX6TB-JC9HT-JTJB3-3JTTB-JWCXX",
+        "type": "shift",
+        "game": "Tiny Tina's Wonderlands",
+        "platform": "universal",
+        "reward": "5 Skeleton Keys",
+        "archived": "2026-12-02 22:11:46.751795+00:00",
+        "expires": "Dec 8, 2026",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shift-codes/"
+      },
+      {
         "code": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
         "type": "shift",
         "game": "Tiny Tina's Wonderlands",
         "platform": "universal",
         "reward": "5 Skeleton Keys",
         "archived": "2026-11-26 00:04:24.875097+00:00",
-        "expires": "Dec 1, 2026",
-        "expired": false,
+        "expires": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shift-codes/"
       },
       {
@@ -6409,8 +6464,8 @@
         "platform": "universal",
         "reward": "5 Skeleton Keys",
         "archived": "2026-11-13 22:04:13.944362+00:00",
-        "expires": "Nov 17, 2026",
-        "expired": false,
+        "expires": "S6RJJ-6THZT-BJJTJ-TB3JT-R995J",
+        "expired": true,
         "link": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shift-codes/"
       },
       {
@@ -6931,6 +6986,17 @@
         "link": "https://mentalmars.com/game-news/tiny-tinas-wonderlands-shift-codes/"
       },
       {
+        "code": "HX6TB-JC9HT-JTJB3-3JTTB-JWCXX",
+        "type": "shift",
+        "game": "Borderlands 4",
+        "platform": "universal",
+        "reward": "5 Golden Keys",
+        "archived": "2026-12-02 22:11:47.607566+00:00",
+        "expires": "Unknown",
+        "expired": false,
+        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
+      },
+      {
         "code": "Z6RBB-9JZHB-BJJTT-JTJJT-3T5X9",
         "type": "shift",
         "game": "Borderlands 4",
@@ -6938,7 +7004,7 @@
         "reward": "5 Golden Keys",
         "archived": "2026-11-26 00:04:25.742901+00:00",
         "expires": "Unknown",
-        "expired": false,
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -6960,7 +7026,7 @@
         "reward": "5 Golden Keys",
         "archived": "2026-11-13 22:04:14.836445+00:00",
         "expires": "Unknown",
-        "expired": false,
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -6971,7 +7037,7 @@
         "reward": "20 Golden Keys",
         "archived": "2026-11-13 22:04:14.836445+00:00",
         "expires": "Unknown",
-        "expired": false,
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -6982,7 +7048,7 @@
         "reward": "3 Golden Keys",
         "archived": "2026-11-13 22:04:14.836445+00:00",
         "expires": "Unknown",
-        "expired": false,
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -6993,7 +7059,7 @@
         "reward": "1 Golden Key2K Japan",
         "archived": "2026-11-13 22:04:14.836445+00:00",
         "expires": "Unknown",
-        "expired": false,
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -7004,7 +7070,7 @@
         "reward": "3 Golden Keys",
         "archived": "2026-11-13 22:04:14.836445+00:00",
         "expires": "Unknown",
-        "expired": false,
+        "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -7015,40 +7081,7 @@
         "reward": "3 Golden Keys",
         "archived": "2026-11-13 22:04:14.836445+00:00",
         "expires": "Unknown",
-        "expired": false,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "3963J-FTBJK-KRBTW-BJBJ3-6Z3RX",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-11-13 22:04:14.836445+00:00",
-        "expires": "Unknown",
         "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "39FJ3-CTJTK-CXTBC-JTJ3T-W95RK",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-11-13 22:04:14.836445+00:00",
-        "expires": "Unknown",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "3SX3J-3XZ55-CR33C-JBBJT-XH395",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "Loveless CosmeticMint Chipset",
-        "archived": "2026-11-13 22:04:14.836445+00:00",
-        "expires": "Unknown",
-        "expired": false,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
       },
       {
@@ -7069,83 +7102,6 @@
         "platform": "universal",
         "reward": "2 Golden Keys",
         "archived": "2026-11-13 22:04:14.836445+00:00",
-        "expires": "Unknown",
-        "expired": false,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "BHFBJ-BBBBC-KXBJW-33TJ3-SX3H5",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-11-13 22:04:14.836445+00:00",
-        "expires": "Unknown",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "BH6TT-9999T-WFTJW-J3BTB-3ZJW5",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-11-13 22:04:14.836445+00:00",
-        "expires": "Unknown",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "T963B-FZ993-KXJB5-JTBJJ-6CBHW",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-11-13 22:04:14.836445+00:00",
-        "expires": "Unknown",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "BZXJB-CZSST-CXBJC-JJ3JT-S3FCW",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-11-13 22:04:14.836445+00:00",
-        "expires": "Unknown",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "39XJ3-3HS9J-KXTTK-B3T3B-5B9KR",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-08-27 19:41:55.707258+00:00",
-        "expires": "Unknown",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "J9X3J-XRH9T-5FJT5-3J3BJ-SZSK6",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-08-14 07:41:55.669719+00:00",
-        "expires": "Unknown",
-        "expired": true,
-        "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
-      },
-      {
-        "code": "THFB3-SW99B-W6JB5-JTTJ3-SKK9W",
-        "type": "shift",
-        "game": "Borderlands 4",
-        "platform": "universal",
-        "reward": "3 Golden Keys",
-        "archived": "2026-08-07 09:37:36.458467+00:00",
         "expires": "Unknown",
         "expired": true,
         "link": "https://mentalmars.com/game-news/borderlands-4-shift-codes/"
